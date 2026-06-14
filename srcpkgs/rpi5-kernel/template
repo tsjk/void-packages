@@ -15,7 +15,7 @@
 # XXX: KEEP IN SYNC WITH rpi-kernel
 pkgname=rpi5-kernel
 version=6.12.119
-revision=1
+revision=2
 _githash=1f307f17d7857b981ddf857a4a40bd2c0c085908
 archs="aarch64*"
 hostmakedepends="perl kmod uboot-mkimage openssl-devel bc bison flex xz pahole
